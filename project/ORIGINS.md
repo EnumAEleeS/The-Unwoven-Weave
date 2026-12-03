@@ -1,24 +1,24 @@
-# Origins of Loomwyrd of Echo
+# Origins of Loom of Echo
 
 ## Русская версия
 
 ### Откуда всё началось
 
-Loomwyrd of Echo вырос из 18 лет настольной ролевой игровой практики.
+Loom of Echo вырос из многолетней практики настольных ролевых игр.
 
-За это время формировались игровой мир, его история, персонажи, события, правила и механики. Идеи проверялись в игровых кампаниях, менялись под влиянием решений участников и постепенно складывались в единую систему.
+За это время формировались игровой мир, его история, персонажи, события и игровые правила. Идеи проверялись в кампаниях, менялись под влиянием решений участников и постепенно складывались в связанную творческую систему.
 
-### От настольной игры к цифровому миру
+### От настольной игры к цифровому проекту
 
-Сегодня проект представляет собой процесс восстановления, систематизации и оцифровки накопленного опыта.
+Текущий этап — восстановление, систематизация и адаптация накопленного опыта для цифровой среды.
 
-Это не просто перенос настольных правил в компьютерную среду. Задача заключается в сохранении многолетнего игрового наследия, переосмыслении его возможностей и адаптации к цифровому формату.
+Задача не сводится к прямому переносу настольных правил в компьютерную игру. Необходимо переосмыслить накопленные идеи, определить подходящие цифровому формату решения и выстроить основу, которую можно развивать дальше.
 
 ### Продолжение развития
 
-Цифровая реализация открывает возможность продолжить развитие мира за пределами привычной настольной кампании.
+Цифровая реализация открывает новые возможности для развития игрового мира, его систем и способов взаимодействия с ним.
 
-Loomwyrd of Echo создаётся как следующий этап существования игрового мира — с возможностью расширять его системы, исследовать новые направления и постепенно формировать новый игровой опыт.
+Loom of Echo — следующий этап этого процесса: от многолетней игровой практики к самостоятельному цифровому проекту.
 
 ---
 
@@ -26,18 +26,18 @@ Loomwyrd of Echo создаётся как следующий этап суще�
 
 ### Where It Began
 
-Loomwyrd of Echo grew out of 18 years of tabletop role-playing experience.
+Loom of Echo grew out of many years of tabletop role-playing experience.
 
-Throughout that time, a game world, its history, characters, events, rules, and mechanics took shape. Ideas were tested in tabletop campaigns, changed through the decisions of participants, and gradually developed into a connected system.
+Over time, a game world, its history, characters, events, and rules took shape. Ideas were tested in campaigns, changed through participants' decisions, and gradually developed into a connected creative system.
 
-### From Tabletop Play to a Digital World
+### From Tabletop Play to a Digital Project
 
-Today, the project is an ongoing process of recovering, organizing, and digitizing that accumulated experience.
+The current stage involves recovering, organizing, and adapting that accumulated experience for a digital environment.
 
-This is not simply a matter of transferring tabletop rules into a computer environment. The goal is to preserve years of creative and gameplay experience, reconsider its possibilities, and adapt it to a digital format.
+The goal is not simply to transfer tabletop rules into a computer game. The ideas need to be reconsidered, translated into systems suited to a digital format, and supported by a foundation that can evolve.
 
 ### Continuing the Journey
 
-Digital implementation creates an opportunity for the world to develop beyond the boundaries of a traditional tabletop campaign.
+Digital implementation creates new opportunities to develop the game world, its systems, and the ways players interact with it.
 
-Loomwyrd of Echo is being built as the next stage in the life of this game world — a foundation for expanding its systems, exploring new directions, and gradually creating new forms of gameplay.
+Loom of Echo is the next stage of that process: moving from years of tabletop play toward an independent digital project.
