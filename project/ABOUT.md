@@ -1,44 +1,39 @@
-# About Loomwyrd of Echo
+# About Loom of Echo
 
-**Project:** Loomwyrd of Echo  
-**Status:** Ongoing development  
-**Documentation:** Public · Continuously evolving
+**Project type:** Independent game-development project  
+**Current stage:** Playable browser prototype · active development  
+**Public documentation:** Russian and English
 
 ## Русская версия
 
 ### О проекте
 
-Loomwyrd of Echo — независимый игровой проект, формирующий собственную игровую вселенную.
+Loom of Echo — независимый игровой проект о развитии персонажа, исследовании неизвестного и постепенном формировании более масштабного игрового мира.
 
-Проект объединяет направления RPG, MUD, roguelite и стратегических игровых систем. Его долгосрочная цель — создание развивающегося игрового мира, в котором исследование, развитие персонажа, открытия и взаимодействие игроков связаны между собой.
+Проект находится на пересечении RPG, MUD, roguelite и стратегических систем подготовки. Его цель — не механически объединить жанры, а создать связанный игровой опыт, в котором исследование, тактические решения и долгосрочное развитие поддерживают друг друга.
 
-### Разработка
+### Подход к разработке
 
-Проект находится в процессе формирования. Работа включает развитие концепции, проверку игровых идей и прототипов, проектирование архитектуры будущей реализации, а также восстановление, систематизацию и расширение материалов игрового мира.
+Разработка ведётся поэтапно: от проверки отдельных игровых идей к согласованной основе игрового цикла, а затем — к расширению систем.
 
-Отдельное направление — подготовка основы для будущих игровых возможностей и взаимодействия игроков.
+Работа включает:
+- формирование и уточнение игрового дизайна;
+- проектирование взаимодействия между игровыми подсистемами;
+- разработку браузерного прототипа;
+- проверку поведения систем и исправление ошибок;
+- документирование решений и контроль соответствия реализации согласованному дизайну.
 
-Не все задуманные функции доступны на текущем этапе. Некоторые направления ещё требуют исследования, проектирования и последующей реализации.
+### Текущее состояние
 
-### Развитие и обновление информации
+На текущем этапе существует браузерный прототип, на котором формируется базовый цикл экспедиции. Реализованные части проекта и направления активной разработки перечислены в [обзоре состояния](STATUS.md).
 
-Публичная документация Loomwyrd of Echo — развивающаяся база материалов о проекте. Она будет постепенно расширяться, уточняться и обновляться по мере развития проекта, а также восстановления, систематизации и дальнейшего раскрытия игрового мира.
-
-Документы отражают подтверждённое состояние проекта и согласованные направления его развития. По мере появления новой информации материалы могут пересматриваться, дополняться и уточняться.
-
-Опубликованные сведения не являются исчерпывающим или окончательным описанием проекта.
-
-### Сообщество
-
-Взаимодействие с сообществом будет развиваться постепенно. В публичных пространствах планируется делиться новостями, демонстрациями процесса разработки, обсуждать идеи и собирать обратную связь.
-
-Форматы участия и взаимодействия будут уточняться по мере развития проекта.
+Прототип служит рабочей средой для проверки игровых систем. Он не претендует на полноту контента, баланс или масштаб конечного проекта.
 
 ### Публичная документация
 
-Этот репозиторий предназначен для знакомства с публичной частью Loomwyrd of Echo и отслеживания её развития.
+Этот репозиторий предназначен для знакомства с проектом и демонстрации выбранных результатов разработки. Он не содержит полного внутреннего архива, исходного кода приватной реализации, закрытых правил баланса или неанонсированных элементов игрового мира.
 
-Он не содержит всей внутренней документации проекта, полной истории игрового мира или закрытых технических материалов.
+Публичные материалы должны отражать проверенное состояние проекта. Если функция ещё не реализована, она обозначается как проектируемая или запланированная.
 
 ---
 
@@ -46,34 +41,29 @@ Loomwyrd of Echo — независимый игровой проект, фор�
 
 ### About the Project
 
-Loomwyrd of Echo is an independent game project building its own game universe.
+Loom of Echo is an independent game-development project focused on character progression, exploration of the unknown, and the gradual formation of a larger game world.
 
-The project brings together elements of RPG, MUD, roguelite, and strategy systems. Its long-term goal is to create an evolving game world where exploration, character progression, discoveries, and player interaction are interconnected.
+The project sits at the intersection of RPG, MUD, roguelite, and strategic preparation systems. The goal is not to combine genres mechanically, but to create a connected experience in which exploration, tactical decisions, and long-term progression reinforce one another.
 
-### Development
+### Development Approach
 
-The project is currently taking shape. Its development includes refining the concept, testing gameplay ideas and prototypes, designing the architecture for future implementation, and recovering, organizing, and expanding the materials that describe the game world.
+Development is iterative: individual gameplay ideas are validated first, then assembled into a coherent gameplay foundation, and expanded in stages.
 
-Another important direction is laying the groundwork for future gameplay features and player interaction.
+The work includes:
+- shaping and refining game design;
+- designing interactions between gameplay subsystems;
+- developing a browser-based prototype;
+- validating system behavior and fixing defects;
+- documenting decisions and keeping implementation aligned with the agreed design.
 
-Not all planned features are available at the current stage. Some areas still require research, design, and implementation.
+### Current State
 
-### Evolving Documentation
+A browser-based prototype currently exists, with work focused on the foundation of the expedition gameplay loop. Implemented areas and active development tracks are listed in the [project status overview](STATUS.md).
 
-The public Loomwyrd of Echo documentation is an evolving collection of project materials. It will be gradually expanded, clarified, and updated as the project develops and as the game world is recovered, organized, and further explored.
-
-The documents describe the project's confirmed state and agreed development directions. As new information becomes available, materials may be revised, expanded, and clarified.
-
-Published information is not intended to be an exhaustive or final description of the project.
-
-### Community
-
-Community interaction will develop gradually. Public spaces are intended for sharing updates, showcasing development progress, discussing ideas, and gathering feedback.
-
-Participation and interaction formats will be clarified as the project evolves.
+The prototype is a working environment for validating gameplay systems. It does not claim to represent the full content, balance, or scale of the intended final project.
 
 ### Public Documentation
 
-This repository provides an introduction to the public side of Loomwyrd of Echo and a way to follow its development.
+This repository introduces the project and demonstrates selected development outcomes. It does not contain the complete internal archive, private implementation source code, confidential balance rules, or unreleased elements of the game world.
 
-It does not contain the project's complete internal documentation, the full history of its game world, or restricted technical materials.
+Public materials are intended to reflect verified project status. Features that are not implemented are identified as design work or future plans.
